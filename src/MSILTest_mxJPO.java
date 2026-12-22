@@ -1,4 +1,4 @@
-/** *  Date        | Modified By   | Remarks  *  29/06/2015  | Ajit          | Made Changes for SMIPL */import java.io.BufferedWriter;
+/***** *  Date        | Modified By   | Remarks  *  29/06/2015  | Ajit          | Made Changes for SMIPL */import java.io.BufferedWriter;
 import java.io.File;
 import java.io.FileWriter;
 import java.text.SimpleDateFormat;
